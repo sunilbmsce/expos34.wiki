@@ -1,3 +1,19 @@
+## Setting up a development environment 
+
+### Clone repo
+```git clone https://github.com/sunilbmsce/expos34```
+
+### Conda setup 
+```conda create environment.yml```
+```conda activate report_dev```
+```conda install requirnments.txt```
+
+### Creating development branch 
+```git checkout -b branch_name```
+
+### Running test
+```py.test --cov-config setup.cfg```
+
 ## Git branching and release process
 ![image](https://user-images.githubusercontent.com/9046487/177457172-68015652-1fc6-4601-bcf0-b0fbd98184f5.png)
 
