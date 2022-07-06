@@ -15,7 +15,6 @@ If you want to contribute reports please refer to the [Contributor's](https://gi
 1. [Pre-install-configuration](https://github.com/sunilbmsce/expos34/wiki/Pre-install-configuration)
 2. [Install](https://github.com/sunilbmsce/expos34/wiki/Install)
 3. [Run a report](https://github.com/sunilbmsce/expos34/wiki/Run-a-report)
-4. [Save the report](https://github.com/sunilbmsce/expos34/wiki/Save-the-report)
 
 
 ## Contributor's 
