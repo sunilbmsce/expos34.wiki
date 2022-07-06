@@ -23,6 +23,7 @@ citation:
   - Article link: "https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Gitflow-release-branch-process-start-finish"
 
 ## Coding standards
+-- Expand
 Please follow the coding standards from [pep 8](https://peps.python.org/pep-0008/). 
 
 ## Check list  
