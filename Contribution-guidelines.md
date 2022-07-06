@@ -1,0 +1,19 @@
+## Git branching and release process
+![image](https://user-images.githubusercontent.com/9046487/177457172-68015652-1fc6-4601-bcf0-b0fbd98184f5.png)
+
+citation:
+  - type: article
+  - authors: "McKenzie Cameron"
+  - Article link: "https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Gitflow-release-branch-process-start-finish"
+
+## Coding standards
+
+https://peps.python.org/pep-0008/
+
+## Check list  
+- [ ] Follow coding principles
+- [ ] At least 90% unit test coverage
+- [ ] Pass all integration testing
+- [ ] Perform pylint and address formatting issues 
+- [ ] Update documentation to reflect the new features
+- [ ] Provide Business approval for user testing 
