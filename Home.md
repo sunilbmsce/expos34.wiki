@@ -6,7 +6,7 @@
 ### Aim 
 
 ## Report user's
-1. Pre-install configuration
+1. [Pre-install-configuration](https://github.com/sunilbmsce/expos34/wiki/Pre-install-configuration)
 2. Install
 3. Run a report
 4. Save the report
