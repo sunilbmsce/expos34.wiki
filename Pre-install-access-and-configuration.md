@@ -20,17 +20,8 @@ select * from corporate.financial_data limit 10;
 
 ![image](https://user-images.githubusercontent.com/9046487/177590443-4ac37223-5caa-4745-acfa-b8bdd074dc1d.png)
 
-### Step 3. AWS configuration 
-
-> Start an EC2 instance 
-
-![image](https://user-images.githubusercontent.com/9046487/177590628-ff398c3d-88be-4463-912f-d25ef18afaff.png)
-
-> Run the below commands
-
-```unix
-bash setup user 
-``` 
+### Step 3. Update AWS configuration 
+-- Setup up access keys
 
 
 ## Previous issues faced
