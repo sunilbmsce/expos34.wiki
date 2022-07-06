@@ -31,3 +31,8 @@ select * from corporate.financial_data limit 10;
 ```unix
 bash setup user 
 ``` 
+
+
+## Previous issues faced
+-- Add issues and solutions 
+
