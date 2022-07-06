@@ -1,17 +1,19 @@
 
+## Financial Reporting 
 
-## Overview 
+### Overview 
 
+### Aim 
 
 ## Report user's
-1. Pre-install configuration, 
+1. Pre-install configuration
 2. Install
 3. Run a report
 4. Save the report
 
 
 ## Contributor's 
-1. Bug fixes
-2. New feature development 
-3. Testing
+1. Contribution guidelines
+2. Bug fixes
+3. New feature development 
 4. Product release
