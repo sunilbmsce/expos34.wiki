@@ -16,14 +16,11 @@ select * from corporate.financial_data limit 10;
 
 > Complete the [Cloud training](dummy_link) 
 
-> Verify access by running the logging into [AWS](dummy_link)
+> Verify access by logging into [AWS](dummy_link)
 
-![image](https://user-images.githubusercontent.com/9046487/177590443-4ac37223-5caa-4745-acfa-b8bdd074dc1d.png)
-
-### Step 3. Update AWS configuration 
--- Setup up access keys
-
+<img src="https://user-images.githubusercontent.com/9046487/177590443-4ac37223-5caa-4745-acfa-b8bdd074dc1d.png" width="400" height="400" >
+> > Successful login page
 
 ## Previous issues faced
--- Add issues and solutions 
+-- Place holder 
 
