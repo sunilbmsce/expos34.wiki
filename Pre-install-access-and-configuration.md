@@ -19,6 +19,7 @@ select * from corporate.financial_data limit 10;
 > Verify access by logging into [AWS](dummy_link)
 
 <img src="https://user-images.githubusercontent.com/9046487/177590443-4ac37223-5caa-4745-acfa-b8bdd074dc1d.png" width="400" height="400" >
+
 > > Successful login page
 
 ## Previous issues faced
