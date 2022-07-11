@@ -22,6 +22,4 @@ select * from corporate.financial_data limit 10;
 
 > > Successful login page
 
-## Previous issues faced
--- Place holder 
 
