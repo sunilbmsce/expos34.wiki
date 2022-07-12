@@ -1,34 +1,34 @@
 ## Setting up a development environment 
 
-> ### Step 1 : Clone repo
+> ### Step 1 : Run below command to Clone repo
 > ```git clone https://github.com/sunilbmsce/expos34```
 
-> ### Step 2 : Conda setup 
+> ### Step 2 : Run below command for Conda setup 
 > ```conda create environment.yml```
 > ```conda activate report_dev```
 > ```conda install requirnments.txt```
 
-> ### Step 3 : Creating development branch 
+> ### Step 3 : Create development branch 
 > ```git checkout -b branch_name```
 
-> ### Step 4 : Running test
+> ### Step 4 : Run test cases 
 > ```py.test --cov-config setup.cfg```
 
 ## Git branching and release process
+We will follow a three way branching git branching process. 
+1. Master : This branch will have the latest code
+2. Release : This branch will have the code to be released
+3. Develop : This branch will have the new feature code under development 
+
 ![image](https://user-images.githubusercontent.com/9046487/177457172-68015652-1fc6-4601-bcf0-b0fbd98184f5.png)
 
-citation:
-  - type: article
-  - authors: "McKenzie Cameron"
-  - Article link: "https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Gitflow-release-branch-process-start-finish"
+[Source : McKenzie Cameron]
 
-## Coding standards
--- Expand
-Please follow the coding standards from [pep 8](https://peps.python.org/pep-0008/). 
+As shown in the image we will pull the development code into the release branch after testing and then pull into the master branch after the release.
 
-## Check list  
+## Development and Release Check list  
 - [ ] Follow coding principles
-- [ ] At least 90% unit test coverage
+- [ ] Run unit test 
 - [ ] Pass all integration testing
 - [ ] Perform pylint and address formatting issues 
 - [ ] Update documentation to reflect the new features
