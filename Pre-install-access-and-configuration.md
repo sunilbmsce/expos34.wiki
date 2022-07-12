@@ -1,9 +1,9 @@
 Please follow the below instructions and apply for access before installing Financial Report tool. 
 
-If you already have access to AWS and Snowflake please skip the below two steps
+If you already have access to AWS and Snowflake please skip to [Install](https://github.com/sunilbmsce/expos34/wiki/Install)
 
 ### Step 1. Apply for access to data on Snowflake
-> Apply to snowflake role "Financial Analyst" under the [access application](dummy_link)
+> Apply to "Financial Analyst data" snowflake role under the [access application](dummy_link)
 
 > Complete the [Data training](dummy_link) 
 
@@ -12,7 +12,7 @@ If you already have access to AWS and Snowflake please skip the below two steps
 select * from corporate.financial_data limit 10;
 ```
 ### Step 2. Apply for access to AWS
-> Apply to AWS role "Financial Analyst" under the [access application](dummy_link)
+> Apply to "Financial Analyst cloud" AWS role under the [access application](dummy_link)
 
 > Complete the [Cloud training](dummy_link) 
 
