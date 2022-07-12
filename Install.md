@@ -2,7 +2,7 @@ Please follow the below instructions for installing Financial Report tool.
 
 Please check your access to AWS and Snowflake. If you need to get access, please refer to [Pre-install-access-and-configuration](https://github.com/sunilbmsce/expos34/wiki/Pre-install-access-and-configuration)
 
-### Step 1. Log into AWS management console using the [AWS URL](dummy url).
+### Step 1. Log into AWS management console using the [AWS URL](dummy_url).
 
 A successful login should look like below. 
 
