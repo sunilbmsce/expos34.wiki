@@ -1,3 +1,5 @@
+Please follow the guidelines provided here to contribute new features to Financial Reporting applications. 
+
 ## Setting up a development environment 
 
 > ### Step 1 : Run below command to Clone repo
