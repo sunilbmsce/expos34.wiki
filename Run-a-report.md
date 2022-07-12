@@ -1,6 +1,6 @@
 Please follow the below instructions for running and downloading a report. 
 
-Please check your access to AWS and Snowflake. If need to get access please refer to [Pre-install-access-and-configuration](https://github.com/sunilbmsce/expos34/wiki/Pre-install-access-and-configuration)
+Please check your access to AWS and Snowflake. If you need to get access, please refer to [Pre-install-access-and-configuration](https://github.com/sunilbmsce/expos34/wiki/Pre-install-access-and-configuration)
 
 ## Basic reports
 ### Step 1. Login into [Financial Reporting](dummy_link) application
