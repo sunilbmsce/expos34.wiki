@@ -1,4 +1,4 @@
-Please follow the below configuration and apply for access before installing Financial Report tool. 
+Please follow the below instructions and apply for access before installing Financial Report tool. 
 
 If you already have access to AWS and Snowflake please skip the below two steps
 
