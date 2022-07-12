@@ -17,7 +17,7 @@ Please follow the guidelines provided here to contribute new features to Financi
 > ```py.test --cov-config setup.cfg```
 
 ## Git branching and release process
-We will follow a three way branching git branching process. 
+Three way git branching strategy is followed to increase collaboration while maintaining stable code releases. 
 1. Master : This branch will have the latest code
 2. Release : This branch will have the code to be released
 3. Develop : This branch will have the new feature code under development 
@@ -26,7 +26,7 @@ We will follow a three way branching git branching process.
 
 [Source : McKenzie Cameron]
 
-As shown in the image we will pull the development code into the release branch after testing and then pull into the master branch after the release.
+As shown in the image we will pull the development code into the release branch after testing and then pull the code into the master branch after the release.
 
 ## Development and Release Check list  
 - [ ] Follow coding principles
