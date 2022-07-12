@@ -1,11 +1,7 @@
 ## Git Release Process
 
-> Version tagging 
-
-> Documentation tagging 
-
-> Release notes 
+-- Place holder 
 
 ## Backwards compatibility
 
- 
+-- Place holder 
