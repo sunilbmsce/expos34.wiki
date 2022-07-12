@@ -1,8 +1,8 @@
-Please follow the below instructions for running and downloading a report. 
-
-Please check your access to AWS and Snowflake. If you need to get access, please refer to [Pre-install-access-and-configuration](https://github.com/sunilbmsce/expos34/wiki/Pre-install-access-and-configuration)
-
 ## Basic reports
+To run a basic report you will need to login to the application, select the report parameters and hit the run button. The step by step guide below will walk you through the process to generate a report.  
+
+Please note: If you need to install the application please refer to [Install](https://github.com/sunilbmsce/expos34/wiki/Install) instructions. If you need to get access, please refer to [Pre-install-access-and-configuration](https://github.com/sunilbmsce/expos34/wiki/Pre-install-access-and-configuration) instructions.
+
 ### Step 1. Login into [Financial Reporting](dummy_link) application
 ### Step 2. Select report type
 
